@@ -1,0 +1,5 @@
+{
+  "watch": ["dist/worker"],
+  "ext": "js",
+  "exec": "node dist/worker/index.js"
+}
